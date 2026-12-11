@@ -1,6 +1,6 @@
 UPDATE
     products
 SET
-    UnitPrice = 21.28
+    UnitPrice = UnitPrice * 1.15
 WHERE
     ProductName = "Redwood Amber Reserve"
